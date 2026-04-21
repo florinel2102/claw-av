@@ -1,0 +1,12 @@
+[Unit]
+Description=Claw daemon
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/claw-daemon serve --config %h/.config/claw/claw.toml
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

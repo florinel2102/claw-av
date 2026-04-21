@@ -1,0 +1,16 @@
+[package]
+name = "claw-client"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+claw-core = { path = "../claw-core" }
+claw-daemon = { path = "../claw-daemon" }
+claw-ipc = { path = "../claw-ipc" }
+serde_json = "1"
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt-multi-thread", "time"] }
+
+[dev-dependencies]
+claw-app = { path = "../claw-app" }
+tempfile = "3"

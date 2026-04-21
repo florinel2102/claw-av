@@ -1,0 +1,10 @@
+[package]
+name = "claw-yara"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+tracing = "0.1"
+walkdir = "2"
+yara-x = "0.13"

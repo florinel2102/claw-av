@@ -1,0 +1,159 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="980" fill="#E8EDF2"/>
+  <rect x="34" y="28" width="1532" height="924" rx="22" fill="#F6F8FB" stroke="#C9D3DE"/>
+  <rect x="34" y="28" width="1532" height="54" rx="22" fill="#F9FBFD"/>
+  <path d="M34 60C34 42.3269 48.3269 28 66 28H1534C1551.67 28 1566 42.3269 1566 60V82H34V60Z" fill="#F9FBFD"/>
+  <line x1="34" y1="82.5" x2="1566" y2="82.5" stroke="#D7DFE8"/>
+  <circle cx="66" cy="55" r="6" fill="#FF5F57"/>
+  <circle cx="86" cy="55" r="6" fill="#FEBC2E"/>
+  <circle cx="106" cy="55" r="6" fill="#28C840"/>
+  <text x="132" y="60" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="600" fill="#415164">Claw Security Center</text>
+  <text x="1386" y="60" font-size="13" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Desktop dashboard mockup</text>
+
+  <rect x="34" y="82" width="248" height="870" fill="#F1F4F8"/>
+  <line x1="282.5" y1="82" x2="282.5" y2="952" stroke="#D7DFE8"/>
+
+  <rect x="60" y="108" width="40" height="40" rx="12" fill="#2F80ED"/>
+  <text x="80" y="134" text-anchor="middle" font-size="22" font-family="Aptos, Segoe UI, sans-serif" font-weight="800" fill="white">C</text>
+  <text x="114" y="120" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.6" fill="#7B8897">CLAW</text>
+  <text x="114" y="144" font-size="24" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Security Center</text>
+
+  <rect x="52" y="170" width="212" height="42" rx="10" fill="white" stroke="#D7DFE8"/>
+  <text x="70" y="197" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="600" fill="#17212B">Dashboard</text>
+  <text x="70" y="241" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">New Scan</text>
+  <text x="70" y="279" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">Scan History</text>
+  <text x="70" y="317" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">Quarantine</text>
+  <text x="70" y="355" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">Reports</text>
+  <text x="70" y="393" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">Settings</text>
+
+  <rect x="52" y="462" width="212" height="118" rx="12" fill="white" fill-opacity="0.74" stroke="#D7DFE8"/>
+  <text x="70" y="488" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">PROTECTION</text>
+  <circle cx="74" cy="510" r="4.5" fill="#2AA36B"/>
+  <text x="86" y="515" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="600" fill="#17212B">Active</text>
+  <text x="70" y="545" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Definitions updated</text>
+  <text x="70" y="566" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">12 minutes ago</text>
+
+  <rect x="52" y="598" width="212" height="144" rx="12" fill="white" fill-opacity="0.74" stroke="#D7DFE8"/>
+  <text x="70" y="624" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">QUICK STATS</text>
+  <text x="70" y="658" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Today</text>
+  <text x="214" y="658" text-anchor="end" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#17212B">1,482 files</text>
+  <text x="70" y="694" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Threats</text>
+  <text x="214" y="694" text-anchor="end" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#17212B">6 findings</text>
+  <text x="70" y="730" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Quarantine</text>
+  <text x="214" y="730" text-anchor="end" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#17212B">3 items</text>
+
+  <rect x="304" y="104" width="1234" height="84" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="328" y="130" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">OVERVIEW</text>
+  <text x="328" y="163" font-size="28" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Device protected. One item needs review.</text>
+  <rect x="1256" y="126" width="124" height="38" rx="10" fill="white" stroke="#C6D1DC"/>
+  <text x="1318" y="150" text-anchor="middle" font-size="14" font-family="Aptos, Segoe UI, sans-serif" font-weight="600" fill="#334155">Open Quarantine</text>
+  <rect x="1392" y="126" width="110" height="38" rx="10" fill="#2F80ED"/>
+  <text x="1447" y="150" text-anchor="middle" font-size="14" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="white">Run Scan</text>
+
+  <rect x="304" y="204" width="472" height="150" rx="14" fill="white" stroke="#D7DFE8"/>
+  <rect x="328" y="244" width="72" height="72" rx="22" fill="#E9F7EF"/>
+  <path d="M364 261L387 270V286C387 297.5 378.5 307.3 364 314C349.5 307.3 341 297.5 341 286V270L364 261Z" fill="#2AA36B"/>
+  <text x="420" y="236" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">PROTECTION STATUS</text>
+  <text x="420" y="268" font-size="30" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Protected</text>
+  <text x="420" y="294" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Real-time monitoring is healthy. The last completed</text>
+  <text x="420" y="316" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">scan reported one isolated low-risk item.</text>
+
+  <rect x="792" y="204" width="230" height="150" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="816" y="236" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">LAST SCAN</text>
+  <text x="816" y="278" font-size="34" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Low risk</text>
+  <text x="816" y="306" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">284 files scanned</text>
+
+  <rect x="1038" y="204" width="230" height="150" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="1062" y="236" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">SCAN TIME</text>
+  <text x="1062" y="278" font-size="34" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">01:24</text>
+  <text x="1062" y="306" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Average for folder scans</text>
+
+  <rect x="1284" y="204" width="254" height="150" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="1308" y="236" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">RULES</text>
+  <text x="1308" y="278" font-size="34" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Base profile</text>
+  <text x="1308" y="306" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Custom rules disabled</text>
+
+  <rect x="304" y="370" width="760" height="256" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="328" y="396" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">RECENT ACTIVITY</text>
+  <text x="328" y="428" font-size="26" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Latest scan sessions</text>
+  <text x="956" y="428" font-size="14" font-family="Aptos, Segoe UI, sans-serif" font-weight="600" fill="#2F80ED">View all</text>
+
+  <rect x="328" y="448" width="712" height="50" rx="12" fill="#F8FAFC" stroke="#D7DFE8"/>
+  <text x="350" y="478" font-size="12" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.1" fill="#6D7B8A">TARGET</text>
+  <text x="570" y="478" font-size="12" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.1" fill="#6D7B8A">MODE</text>
+  <text x="805" y="478" font-size="12" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.1" fill="#6D7B8A">VERDICT</text>
+  <text x="958" y="478" font-size="12" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.1" fill="#6D7B8A">TIME</text>
+
+  <line x1="328" y1="530.5" x2="1040" y2="530.5" stroke="#D7DFE8"/>
+  <text x="350" y="548" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Downloads</text>
+  <text x="570" y="548" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Recursive folder scan</text>
+  <rect x="792" y="530" width="80" height="28" rx="14" fill="#FFF5DF"/>
+  <text x="832" y="548" text-anchor="middle" font-size="13" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#C38A1F">Low risk</text>
+  <text x="958" y="548" font-size="13" font-family="Cascadia Code, Consolas, monospace" fill="#6D7B8A">08:42</text>
+
+  <line x1="328" y1="582.5" x2="1040" y2="582.5" stroke="#D7DFE8"/>
+  <text x="350" y="600" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">invoice_viewer.exe</text>
+  <text x="570" y="600" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Single file scan</text>
+  <rect x="792" y="582" width="84" height="28" rx="14" fill="#FFEDF0"/>
+  <text x="834" y="600" text-anchor="middle" font-size="13" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#C64E58">Malicious</text>
+  <text x="958" y="600" font-size="13" font-family="Cascadia Code, Consolas, monospace" fill="#6D7B8A">Yesterday</text>
+
+  <line x1="328" y1="634.5" x2="1040" y2="634.5" stroke="#D7DFE8"/>
+  <text x="350" y="652" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">USB Backup</text>
+  <text x="570" y="652" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">IOC-assisted scan</text>
+  <rect x="792" y="634" width="64" height="28" rx="14" fill="#E9F7EF"/>
+  <text x="824" y="652" text-anchor="middle" font-size="13" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#2AA36B">Clean</text>
+  <text x="958" y="652" font-size="13" font-family="Cascadia Code, Consolas, monospace" fill="#6D7B8A">Yesterday</text>
+
+  <rect x="1080" y="370" width="458" height="256" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="1104" y="396" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">ACTIONS</text>
+  <text x="1104" y="428" font-size="26" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Recommended next steps</text>
+  <line x1="1104" y1="458.5" x2="1512" y2="458.5" stroke="#D7DFE8"/>
+  <text x="1104" y="490" font-size="16" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Review quarantined DLL</text>
+  <text x="1104" y="512" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Suspicious imports and one high-entropy section.</text>
+  <line x1="1104" y1="542.5" x2="1512" y2="542.5" stroke="#D7DFE8"/>
+  <text x="1104" y="574" font-size="16" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Scan Downloads again</text>
+  <text x="1104" y="596" font-size="14" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Most recent detection originated from this folder.</text>
+
+  <rect x="304" y="642" width="400" height="270" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="328" y="668" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">THREAT CATEGORIES</text>
+  <text x="328" y="700" font-size="26" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Finding distribution</text>
+  <text x="328" y="756" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">PE imports</text>
+  <rect x="466" y="744" width="190" height="10" rx="5" fill="#E8EDF3"/>
+  <rect x="466" y="744" width="141" height="10" rx="5" fill="#2F80ED"/>
+  <text x="670" y="756" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">9</text>
+  <text x="328" y="812" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">Section entropy</text>
+  <rect x="466" y="800" width="190" height="10" rx="5" fill="#E8EDF3"/>
+  <rect x="466" y="800" width="98" height="10" rx="5" fill="#D9A13C"/>
+  <text x="670" y="812" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">6</text>
+  <text x="328" y="868" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#334155">IOC matches</text>
+  <rect x="466" y="856" width="190" height="10" rx="5" fill="#E8EDF3"/>
+  <rect x="466" y="856" width="66" height="10" rx="5" fill="#C64E58"/>
+  <text x="670" y="868" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">4</text>
+
+  <rect x="720" y="642" width="400" height="270" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="744" y="668" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">QUARANTINE</text>
+  <text x="744" y="700" font-size="26" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Pending review</text>
+  <text x="1018" y="700" font-size="14" font-family="Aptos, Segoe UI, sans-serif" font-weight="600" fill="#2F80ED">Manage</text>
+  <rect x="744" y="724" width="352" height="56" rx="12" fill="#FFF6F7" stroke="#F0C7CD"/>
+  <text x="762" y="747" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">invoice_viewer.exe</text>
+  <text x="762" y="768" font-size="13" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Malicious verdict · isolated automatically</text>
+  <rect x="744" y="794" width="352" height="56" rx="12" fill="#FBFCFD" stroke="#D7DFE8"/>
+  <text x="762" y="817" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">printer_patch.dll</text>
+  <text x="762" y="838" font-size="13" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Awaiting analyst decision</text>
+  <rect x="744" y="864" width="352" height="56" rx="12" fill="#FBFCFD" stroke="#D7DFE8"/>
+  <text x="762" y="887" font-size="15" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">macro_update.scr</text>
+  <text x="762" y="908" font-size="13" font-family="Aptos, Segoe UI, sans-serif" fill="#6D7B8A">Low confidence detection</text>
+
+  <rect x="1136" y="642" width="402" height="270" rx="14" fill="white" stroke="#D7DFE8"/>
+  <text x="1160" y="668" font-size="11" font-family="Aptos, Segoe UI, sans-serif" letter-spacing="1.8" fill="#6D7B8A">ENGINE</text>
+  <text x="1160" y="700" font-size="26" font-family="Aptos, Segoe UI, sans-serif" font-weight="700" fill="#0F1720">Core modules</text>
+  <circle cx="1168" cy="742" r="4.5" fill="#2AA36B"/>
+  <text x="1180" y="747" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#17212B">IOC hash matching</text>
+  <circle cx="1168" cy="786" r="4.5" fill="#2AA36B"/>
+  <text x="1180" y="791" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#17212B">PE header parsing</text>
+  <circle cx="1168" cy="830" r="4.5" fill="#2AA36B"/>
+  <text x="1180" y="835" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#17212B">Quarantine storage</text>
+  <circle cx="1168" cy="874" r="4.5" fill="#94A3B8"/>
+  <text x="1180" y="879" font-size="15" font-family="Aptos, Segoe UI, sans-serif" fill="#17212B">YARA integration pending</text>
+</svg>

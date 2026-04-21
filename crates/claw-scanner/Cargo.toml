@@ -1,0 +1,47 @@
+[package]
+name = "claw-scanner"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[features]
+default = []
+sandbox = ["dep:claw-sandbox"]
+unicorn = ["sandbox", "claw-sandbox/unicorn"]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+claw-core = { path = "../claw-core" }
+claw-formats = { path = "../claw-formats" }
+claw-sandbox = { path = "../claw-sandbox", optional = true }
+claw-yara = { path = "../claw-yara" }
+memmap2 = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sha2 = "0.10"
+swc_common = "20.0.0"
+swc_ecma_ast = "22.0.0"
+swc_ecma_parser = "37.0.0"
+swc_ecma_visit = "22.0.0"
+toml = "0.8"
+tracing = "0.1"
+walkdir = "2"
+
+[dev-dependencies]
+goblin = "0.8"
+stats_alloc = "0.1"
+tempfile = "3"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[[bench]]
+name = "scan_metrics"
+harness = false
+
+[[bench]]
+name = "script_analysis_metrics"
+harness = false
+
+[[bench]]
+name = "parse_strategy_metrics"
+harness = false

@@ -1,0 +1,22 @@
+[history]
+path = ".claw/history"
+
+[quarantine]
+path = ".claw/quarantine"
+
+[daemon]
+runtime_dir = ".claw/run"
+max_queue_depth = 8
+recent_jobs_limit = 16
+
+[watch]
+enabled = true
+paths = ["/Users/florinpricopie/Downloads"]
+recursive = true
+debounce_ms = 300
+prefer_polling = false
+poll_interval_ms = 1000
+rescan_cooldown_ms = 30000
+
+[yara]
+enabled = false

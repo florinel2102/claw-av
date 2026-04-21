@@ -1,0 +1,17 @@
+[package]
+name = "claw-app"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+claw-core = { path = "../claw-core" }
+claw-scanner = { path = "../claw-scanner" }
+claw-store = { path = "../claw-store" }
+tracing = "0.1"
+
+[dev-dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+serde_json = "1"
+tempfile = "3"
+zip = { version = "2", default-features = false, features = ["deflate"] }

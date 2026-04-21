@@ -1,0 +1,11 @@
+[package]
+name = "claw-formats"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+claw-core = { path = "../claw-core" }
+goblin = "0.8"
+pelite = "0.10"
+zip = { version = "2", default-features = false, features = ["deflate"] }

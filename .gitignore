@@ -1,0 +1,7 @@
+/target
+.DS_Store
+/.claw/
+/tools-local/
+*.db-wal
+*.db-shm
+*.db.corrupt-*

@@ -1,0 +1,36 @@
+name: scanner-benchmarks
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: scanner-benchmarks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scan-budgets:
+    name: scan benchmark budgets
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run scan latency/allocation budgets
+        run: ./tools/check_scan_budgets.sh
+
+      - name: Upload benchmark metrics
+        uses: actions/upload-artifact@v4
+        with:
+          name: scanner-benchmark-metrics
+          path: target/benchmark-metrics/*.csv

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claw Dashboard Mockup</title>
+  <link rel="stylesheet" href="./dashboard.css">
+</head>
+<body>
+  <div class="desktop">
+    <div class="window">
+      <header class="titlebar">
+        <div class="traffic">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="window-title">Claw Security Center</div>
+        <div class="window-meta">Desktop dashboard mockup</div>
+      </header>
+
+      <div class="workspace">
+        <aside class="sidebar">
+          <div class="brand">
+            <div class="brand-mark">C</div>
+            <div>
+              <p class="caption">Claw</p>
+              <h1>Security Center</h1>
+            </div>
+          </div>
+
+          <nav class="nav">
+            <a class="nav-item active" href="#dashboard">Dashboard</a>
+            <a class="nav-item" href="#new-scan">New Scan</a>
+            <a class="nav-item" href="#history">Scan History</a>
+            <a class="nav-item" href="#quarantine">Quarantine</a>
+            <a class="nav-item" href="#reports">Reports</a>
+            <a class="nav-item" href="#settings">Settings</a>
+          </nav>
+
+          <section class="sidebar-card">
+            <p class="section-label">Protection</p>
+            <div class="sidebar-status">
+              <span class="status-dot status-dot-good"></span>
+              Active
+            </div>
+            <p class="muted">Definitions updated 12 minutes ago</p>
+          </section>
+
+          <section class="sidebar-card">
+            <p class="section-label">Quick Stats</p>
+            <dl class="stats-list">
+              <div>
+                <dt>Today</dt>
+                <dd>1,482 files</dd>
+              </div>
+              <div>
+                <dt>Threats</dt>
+                <dd>6 findings</dd>
+              </div>
+              <div>
+                <dt>Quarantine</dt>
+                <dd>3 items</dd>
+              </div>
+            </dl>
+          </section>
+        </aside>
+
+        <main class="content">
+          <section class="status-strip">
+            <div>
+              <p class="section-label">Overview</p>
+              <h2 id="dashboard">Device protected. One item needs review.</h2>
+            </div>
+
+            <div class="action-row">
+              <button class="button button-secondary" type="button">Open Quarantine</button>
+              <button class="button button-primary" type="button">Run Scan</button>
+            </div>
+          </section>
+
+          <section class="summary-grid">
+            <article class="protection-card">
+              <div class="shield">
+                <div class="shield-core"></div>
+              </div>
+
+              <div class="protection-copy">
+                <p class="section-label">Protection Status</p>
+                <h3>Protected</h3>
+                <p class="muted">
+                  Real-time monitoring is healthy. The last completed scan reported one low-risk
+                  item that is already isolated for review.
+                </p>
+              </div>
+            </article>
+
+            <article class="metric-card">
+              <p class="section-label">Last Scan</p>
+              <strong>Low risk</strong>
+              <span>284 files scanned</span>
+            </article>
+
+            <article class="metric-card">
+              <p class="section-label">Scan Time</p>
+              <strong>01:24</strong>
+              <span>Average for folder scans</span>
+            </article>
+
+            <article class="metric-card">
+              <p class="section-label">Rules</p>
+              <strong>Base profile</strong>
+              <span>Custom rules disabled</span>
+            </article>
+          </section>
+
+          <section class="panel-grid">
+            <article class="panel panel-large">
+              <div class="panel-header">
+                <div>
+                  <p class="section-label">Recent Activity</p>
+                  <h3>Latest scan sessions</h3>
+                </div>
+                <a href="#history">View all</a>
+              </div>
+
+              <div class="table">
+                <div class="table-row table-head">
+                  <span>Target</span>
+                  <span>Mode</span>
+                  <span>Verdict</span>
+                  <span>Time</span>
+                </div>
+                <div class="table-row">
+                  <strong>Downloads</strong>
+                  <span>Recursive folder scan</span>
+                  <span class="pill pill-amber">Low risk</span>
+                  <time>08:42</time>
+                </div>
+                <div class="table-row">
+                  <strong>invoice_viewer.exe</strong>
+                  <span>Single file scan</span>
+                  <span class="pill pill-red">Malicious</span>
+                  <time>Yesterday</time>
+                </div>
+                <div class="table-row">
+                  <strong>USB Backup</strong>
+                  <span>IOC-assisted scan</span>
+                  <span class="pill pill-green">Clean</span>
+                  <time>Yesterday</time>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <div>
+                  <p class="section-label">Actions</p>
+                  <h3>Recommended next steps</h3>
+                </div>
+              </div>
+
+              <ul class="compact-list">
+                <li>
+                  <strong>Review quarantined DLL</strong>
+                  <span>Suspicious imports and one high-entropy section.</span>
+                </li>
+                <li>
+                  <strong>Scan Downloads again</strong>
+                  <span>Most recent detection originated from this folder.</span>
+                </li>
+                <li>
+                  <strong>Prepare custom rule set</strong>
+                  <span>Useful once YARA support is enabled in the core.</span>
+                </li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="panel-grid panel-grid-bottom">
+            <article class="panel">
+              <div class="panel-header">
+                <div>
+                  <p class="section-label">Threat Categories</p>
+                  <h3>Finding distribution</h3>
+                </div>
+              </div>
+
+              <div class="bars">
+                <div class="bar-row">
+                  <span>PE imports</span>
+                  <div class="bar-track"><div class="bar-fill fill-blue" style="width: 74%"></div></div>
+                  <strong>9</strong>
+                </div>
+                <div class="bar-row">
+                  <span>Section entropy</span>
+                  <div class="bar-track"><div class="bar-fill fill-amber" style="width: 52%"></div></div>
+                  <strong>6</strong>
+                </div>
+                <div class="bar-row">
+                  <span>IOC matches</span>
+                  <div class="bar-track"><div class="bar-fill fill-red" style="width: 35%"></div></div>
+                  <strong>4</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <div>
+                  <p class="section-label">Quarantine</p>
+                  <h3>Pending review</h3>
+                </div>
+                <a href="#quarantine">Manage</a>
+              </div>
+
+              <div class="quarantine-item critical">
+                <strong>invoice_viewer.exe</strong>
+                <span>Malicious verdict · isolated automatically</span>
+              </div>
+
+              <div class="quarantine-item">
+                <strong>printer_patch.dll</strong>
+                <span>Awaiting analyst decision</span>
+              </div>
+
+              <div class="quarantine-item">
+                <strong>macro_update.scr</strong>
+                <span>Low confidence detection</span>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <div>
+                  <p class="section-label">Engine</p>
+                  <h3>Core modules</h3>
+                </div>
+              </div>
+
+              <ul class="engine-list">
+                <li><span class="status-dot status-dot-good"></span> IOC hash matching</li>
+                <li><span class="status-dot status-dot-good"></span> PE header parsing</li>
+                <li><span class="status-dot status-dot-good"></span> Quarantine storage</li>
+                <li><span class="status-dot status-dot-neutral"></span> YARA integration pending</li>
+              </ul>
+            </article>
+          </section>
+        </main>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+[workspace]
+members = [
+    "crates/claw-app",
+    "crates/claw-client",
+    "crates/claw-daemon",
+    "crates/claw-core",
+    "crates/claw-ipc",
+    "crates/claw-formats",
+    "crates/claw-sandbox",
+    "crates/claw-scanner",
+    "crates/claw-store",
+    "crates/claw-yara",
+    "crates/claw-cli",
+]
+default-members = [
+    "crates/claw-app",
+    "crates/claw-client",
+    "crates/claw-daemon",
+    "crates/claw-core",
+    "crates/claw-ipc",
+    "crates/claw-formats",
+    "crates/claw-sandbox",
+    "crates/claw-scanner",
+    "crates/claw-store",
+    "crates/claw-yara",
+    "crates/claw-cli",
+]
+resolver = "2"
