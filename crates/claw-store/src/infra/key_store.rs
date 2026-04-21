@@ -2,7 +2,6 @@
 // SPDX-License-Identifier: Apache-2.0
 use crate::error::{ClawError, Result};
 use rand::{RngCore, rngs::OsRng};
-use std::os::unix::fs::PermissionsExt;
 use std::{
     fs,
     path::{Path, PathBuf},
@@ -131,6 +130,8 @@ fn temporary_sibling_path(path: &Path) -> Result<PathBuf> {
 
 #[cfg(unix)]
 fn apply_directory_permissions(path: &Path) -> Result<()> {
+    use std::os::unix::fs::PermissionsExt;
+
     fs::set_permissions(path, fs::Permissions::from_mode(0o700)).map_err(|source| ClawError::Io {
         path: path.to_path_buf(),
         source,
@@ -144,6 +145,8 @@ fn apply_directory_permissions(_path: &Path) -> Result<()> {
 
 #[cfg(unix)]
 fn apply_file_permissions(path: &Path) -> Result<()> {
+    use std::os::unix::fs::PermissionsExt;
+
     fs::set_permissions(path, fs::Permissions::from_mode(0o600)).map_err(|source| ClawError::Io {
         path: path.to_path_buf(),
         source,
